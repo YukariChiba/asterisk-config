@@ -41,7 +41,7 @@
 
 ### Fax (40XX)
 
-- 4001: Fax Receive Queue / Sender
+- 4001: Fax Receive (built-in `ReceiveFAX`) / Sender, saves TIFF and PDF to `/var/www/fax-rx`
 
 ### Dialup (41XX)
 
