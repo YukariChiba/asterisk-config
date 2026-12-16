@@ -7,6 +7,7 @@
 - 0011: phone
 - 0012: lpc
 - 0013: soft modem
+- 0014: tablet
 
 ### Gensokyo Home (002x)
 
